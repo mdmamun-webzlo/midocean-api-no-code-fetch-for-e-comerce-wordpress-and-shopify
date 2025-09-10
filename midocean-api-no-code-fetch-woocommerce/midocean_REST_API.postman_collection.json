@@ -1,0 +1,1259 @@
+{
+	"info": {
+		"_postman_id": "You're API is here!",
+		"name": "midocean REST API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "30192184"
+	},
+	"item": [
+		{
+			"name": "Product information",
+			"item": [
+				{
+					"name": "Product information JSON",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/products/2.0?language=en",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"products",
+								"2.0"
+							],
+							"query": [
+								{
+									"key": "language",
+									"value": "en"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Product information XML",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/xml",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/products/2.0?language=en",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"products",
+								"2.0"
+							],
+							"query": [
+								{
+									"key": "language",
+									"value": "en"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Product information CSV",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/csv",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/products/2.0?language=en",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"products",
+								"2.0"
+							],
+							"query": [
+								{
+									"key": "language",
+									"value": "en"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Stock",
+			"item": [
+				{
+					"name": "Stock JSON",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/stock/2.0",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"stock",
+								"2.0"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Stock XML",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/xml",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/stock/2.0",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"stock",
+								"2.0"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Stock CSV",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/csv",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/stock/2.0",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"stock",
+								"2.0"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Print information",
+			"item": [
+				{
+					"name": "Print feed JSON",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/printdata/1.0",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"printdata",
+								"1.0"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Print feed XML",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/xml",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/printdata/1.0",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"printdata",
+								"1.0"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Pricelists",
+			"item": [
+				{
+					"name": "Product pricelist JSON",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/pricelist/2.0/",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"pricelist",
+								"2.0",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Print Pricelist JSON",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/printpricelist/2.0/",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"printpricelist",
+								"2.0",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Product pricelist XML",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/xml",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/pricelist/2.0/",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"pricelist",
+								"2.0",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Print Pricelist XML",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/xml",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/printpricelist/2.0/",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"printpricelist",
+								"2.0",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Product pricelist CSV",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/csv",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/pricelist/2.0/",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"pricelist",
+								"2.0",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Print Pricelist CSV",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "text/csv",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/printpricelist/2.0/",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"printpricelist",
+								"2.0",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Create order",
+			"item": [
+				{
+					"name": "Print order",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"description": "JSON version",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "text/xml",
+								"description": "XML version",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_header\":{\r\n        \"preferred_shipping_date\":\"2024-05-01\",\r\n        \"currency\":\"EUR\",\r\n        \"contact_email\":\"contact e-mail\",\r\n        \"check_price\":\"false\",\r\n        \"shipping_address\":{\r\n            \"contact_name\":\"Contact name\",\r\n            \"company_name\":\"Company name\",\r\n            \"street1\":\"Street\",\r\n            \"street2\":\"Street\",\r\n            \"postal_code\":\"Postal code\",\r\n            \"city\":\"City\",\r\n            \"region\":\"\",\r\n            \"country\":\"NL\",\r\n            \"email\":\"contact e-mail\",\r\n            \"phone\":\"phone\"\r\n        },\r\n        \"po_number\":\"your order reference\",\r\n        \"timestamp\":\"2024-04-24T00:00:00\",\r\n        \"contact_name\":\"Contact name\",\r\n        \"order_type\":\"PRINT\"\r\n    },\r\n    \"order_lines\":[\r\n        {\r\n            \"order_line_id\":\"1\",\r\n            \"master_code\":\"AR1804\",\r\n            \"quantity\":\"100\",\r\n            \"expected_price\":\"0\",\r\n            \"printing_positions\":[\r\n                {\r\n                    \"id\":\"FRONT\",\r\n                    \"print_size_height\":\"190\",\r\n                    \"print_size_width\":\"120\",\r\n                    \"printing_technique_id\":\"S2\",\r\n                    \"number_of_print_colors\":\"1\",\r\n                    \"print_artwork_url\": \"your logo URL\",\r\n                    \"print_mockup_url\": \"your mockup URL\",\r\n                    \"print_instruction\":\"Print instructions\",\r\n                    \"print_colors\":[\r\n                        {\r\n                            \"color\":\"Pantone 4280C\"\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"print_items\":[\r\n                {\r\n                \"item_color_number\":\"03\",\r\n                \"quantity\":\"100\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api.midocean.com/gateway/order/2.1/create",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"order",
+								"2.1",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Normal order",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_header\": {\r\n        \"preferred_shipping_date\":\"2024-05-01\",\r\n        \"check_price\": \"false\",\r\n        \"currency\": \"EUR\",\r\n        \"contact_email\": \"Contact e-mail\",\r\n        \"shipping_address\": {\r\n            \"contact_name\": \"Contact name\",\r\n            \"company_name\": \"Company name\",\r\n            \"street1\": \"Street\",\r\n            \"street2\": \"Street\",\r\n            \"postal_code\": \"Postal code\",\r\n            \"city\": \"City\",\r\n            \"region\": \"\",\r\n            \"country\": \"NL\",\r\n            \"email\": \"contact e-mail\",\r\n            \"phone\": \"phone\"\r\n        },\r\n        \"po_number\":\"your order reference\",\r\n        \"timestamp\":\"2024-04-24T00:00:00\",\r\n        \"contact_name\":\"Contact name\",\r\n        \"order_type\":\"NORMAL\"\r\n    },\r\n    \"order_lines\": [\r\n        {\r\n            \"order_line_id\": \"1\",\r\n            \"sku\": \"KC3314-32\",\r\n            \"quantity\": \"10\",\r\n            \"expected_price\": \"0\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api.midocean.com/gateway/order/2.1/create",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"order",
+								"2.1",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Sample order",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"order_header\": {\r\n            \"preferred_shipping_date\":\"2024-05-01\",\r\n            \"check_price\": \"false\",\r\n            \"currency\": \"EUR\",\r\n            \"contact_email\": \"contact e-mail\",\r\n            \"shipping_address\": {\r\n                \"contact_name\": \"Shipping contact name\",\r\n                \"company_name\": \"Shipping company name\",\r\n                \"street1\": \"Street\",\r\n                \"street2\": \"Street\",\r\n                \"postal_code\": \"Postal code\",\r\n                \"city\": \"City\",\r\n                \"region\": \"\",\r\n                \"country\": \"NL\",\r\n                \"email\": \"contact e-mail\",\r\n                \"phone\": \"\"\r\n            },\r\n        \"po_number\":\"your order reference\",\r\n        \"timestamp\":\"2024-04-24T00:00:00\",\r\n        \"contact_name\":\"Contact name\",\r\n        \"order_type\":\"SAMPLE\"\r\n        },\r\n        \"order_lines\": [\r\n            {\r\n                \"order_line_id\": \"1\",\r\n                \"sku\": \"AR1804-03\",\r\n                \"quantity\": \"1\",\r\n                \"expected_price\": \"0\"\r\n            }\r\n        ]\r\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api.midocean.com/gateway/order/2.1/create",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"order",
+								"2.1",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Order details",
+			"item": [
+				{
+					"name": "Order details",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-Gateway-APIKey",
+								"value": "You're API is here!"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"description": "JSON version",
+								"type": "text",
+								"disabled": true
+							},
+							{
+								"key": "Accept",
+								"value": "text/xml",
+								"description": "XML version",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"url": {
+							"raw": "https://api.midocean.com/gateway/order/2.1/detail?order_number=000000000",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"order",
+								"2.1",
+								"detail"
+							],
+							"query": [
+								{
+									"key": "order_number",
+									"value": "000000000"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Proof approval",
+			"item": [
+				{
+					"name": "Approve",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-customerId",
+								"value": "{{customerNumber}}"
+							},
+							{
+								"key": "x-correlation-id",
+								"value": "7e7433f7-d575-4c53-95ab-effa25c13bab"
+							},
+							{
+								"key": "x-token",
+								"value": ""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"order_number\": \"000000000\",\r\n  \"order_line_id\": \"100\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api.midocean.com/gateway/proof/1.0/approve",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"proof",
+								"1.0",
+								"approve"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Reject",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-customerId",
+								"value": "{{customerNumber}}"
+							},
+							{
+								"key": "x-correlation-id",
+								"value": "7e7433f7-d575-4c53-95ab-effa25c13bab"
+							},
+							{
+								"key": "x-token",
+								"value": ""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"order_number\": \"000000000\",\r\n  \"order_line_id\": \"100\",\r\n  \"rejection_code\": 3,\r\n  \"rejection_comment\": \"Your instructions to prepress\",\r\n  \"additional_files\": [],\r\n  \"new_artworks\": []\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api.midocean.com/gateway/proof/1.0/reject",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"proof",
+								"1.0",
+								"reject"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add artwork",
+					"request": {
+						"auth": {
+							"type": "apikey",
+							"apikey": [
+								{
+									"key": "value",
+									"value": "You're API is here!",
+									"type": "string"
+								},
+								{
+									"key": "key",
+									"value": "x-Gateway-APIKey",
+									"type": "string"
+								},
+								{
+									"key": "in",
+									"value": "header",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-customerId",
+								"value": "{{customerNumber}}"
+							},
+							{
+								"key": "x-correlation-id",
+								"value": "7e7433f7-d575-4c53-95ab-effa25c13bab"
+							},
+							{
+								"key": "x-token",
+								"value": ""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"order_number\": \"000000000\",\r\n  \"order_line_id\": \"100\",\r\n  \"position_name\": \"FRONT\",\r\n  \"artwork_url\": \"your logo URL\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api.midocean.com/gateway/proof/1.0/addartwork",
+							"protocol": "https",
+							"host": [
+								"api",
+								"midocean",
+								"com"
+							],
+							"path": [
+								"gateway",
+								"proof",
+								"1.0",
+								"addartwork"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
